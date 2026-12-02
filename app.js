@@ -43,6 +43,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 app.use('/css', express.static(__dirname + '/node_modules/bootstrap/dist/css'));
+app.use('/css1', express.static(__dirname + '/node_modules/bootstrap-icons/font'));
 app.use('/js', express.static(__dirname + '/node_modules/bootstrap/dist/js'));
 app.use(express.static(path.join(__dirname, 'public')));
 
